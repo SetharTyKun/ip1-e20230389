@@ -1,9 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-    --color-header: #3d3730;        /* dark brown */
-    --color-paper: #e2dcc5;         /* page background */
-    --color-card: #faf9f4;          /* small cream cards */
-    --color-ink: #2b2a26;           /* normal text */
-    --color-accent: #1d62c2;        /* buttons and links (blue)*/
+    /* background & header */
+    --color-header: #3d3730;        /* dark brown */ 
+    --color-paper: #e3deca;         /* cream */
+
+    /* button */
+    --color-button: #1266ba;        /* blue */
+    
+    /* card */
+    --color-card: #faf9f4;          /* cream */
+    --color-border: #e5e1d2;        /* darker cream */
+
+    /* text */
+    --color-normal-text: #3d382e;           /* normal text */
 }

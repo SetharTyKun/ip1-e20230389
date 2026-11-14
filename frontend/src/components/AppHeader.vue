@@ -23,7 +23,7 @@
                 class="flex-1 rounded-lg border border-gray-300 bg-white px-2 py-1"
             />
 
-            <button class="bg-accent text-white px-3 py-1 rounded-lg">
+            <button class="bg-button text-white px-3 py-1 rounded-lg border border-[#105aa6]">
                 Login
             </button>
 
