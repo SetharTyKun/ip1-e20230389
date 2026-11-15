@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  <div class="min-h-screen bg-paper">
+  <div class="min-h-screen bg-paper pb-16">
     <AppHeader/>
     <RouterView/>
   </div>

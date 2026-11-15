@@ -6,7 +6,7 @@ export const router = createRouter({
     // public
     { path: '/', name: 'home', component: () => import('@/views/HomeView.vue') },
     { path: '/login', name: 'login', component: () => import('@/views/LoginView.vue') },
-    { path: '/register', name: 'register', component: () => import('@/views/RegisterView.vue') },
+    { path: '/signup', name: 'register', component: () => import('@/views/SignUpView.vue') },
 
     // catalogue (members and librarians)
     { path: '/books', name: 'catalogue', component: () => import('@/views/BookView.vue') },

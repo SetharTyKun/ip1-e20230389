@@ -5,7 +5,7 @@
     import CategoryCarousel from '@/components/CategoryCarousel.vue'
     import BookList from '@/components/BookList.vue'
     import HowItWorks from '@/components/HowItWorks.vue'
-
+    import About from '@/components/About.vue'
     const selected = ref('Science')
 
 </script>
@@ -26,7 +26,9 @@
 
             <BookList :selected="selected" class="mb-8"/>
             
-            <HowItWorks />
+            <HowItWorks class="mb-6"/>
+
+            <About />
         </div>
     </div>
 </template>
