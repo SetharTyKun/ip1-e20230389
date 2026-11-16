@@ -14,6 +14,7 @@ export const router = createRouter({
 
     // members
     { path: '/my-loans', name: 'my-loans', component: () => import('@/views/MyLoansView.vue') },
+    { path: '/bookmarks', name: 'bookmarks', component: () => import('@/views/BookmarkView.vue')},
     
     // librarians
     { path: '/staff/books', name: 'staff-books', component: () => import('@/views/StaffBooksView.vue') },

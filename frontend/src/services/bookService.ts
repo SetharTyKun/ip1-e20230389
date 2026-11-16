@@ -6,6 +6,13 @@ export async function getBooks(): Promise<Book[]> {
     return response.data
 }
 
+export async function getBookById(id: number): Promise<Book> {
+    const response = await api.get<Book>(`/books/${id}`)
+    return response.data
+}
+
+
+
 /* 
     Response shape (Object):
     {

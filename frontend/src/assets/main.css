@@ -15,3 +15,17 @@
     /* text */
     --color-normal-text: #3d382e;           /* normal text */
 }
+
+/* tuning the default styles from floating-vue */
+.v-popper--theme-tooltip .v-popper__inner {
+    background: var(--color-header);
+    border-radius: 12px;
+}
+
+.v-popper--theme-tooltip .v-popper__arrow-inner {
+    border-color: var(--color-header);
+}
+
+.v-popper--theme-tooltip .v-popper__arrow-outer {
+    border-color: var(--color-header);
+}

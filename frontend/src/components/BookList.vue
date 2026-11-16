@@ -1,4 +1,5 @@
 <script setup lang="ts">
+    import BookCard from './BookCard.vue'
     import type { Book } from '@/types/book'
     import { storeToRefs } from 'pinia'
     import { useBooksStore } from '@/stores/books'
@@ -159,18 +160,12 @@
 
             <p class="text-lg mb-3">Trending in {{ selected }}</p>
             <div class="flex gap-6 mb-8 overflow-x-auto pb-3 scrollbar-thin [scrollbar-color:var(--color-paper)_transparent]">
-                <div v-for="book in books" :key="book.id" class="w-30 shrink-0 flex flex-col gap-2">
-                    <img :src="book.cover_url!" alt="" class="w-30 h-48 object-cover rounded-sm shadow-md">
-                    <button class="text-[12px] bg-button text-white border border-[#105aa6] rounded-md shadow-md py-0.5 cursor-pointer duration-100 active:scale-97">View details</button>
-                </div>
+                <BookCard v-for="book in books" :key="book.id" :book="book"/>
             </div>
 
             <p class="text-lg mb-3">New Arrivals</p>
-            <div class="flex gap-6 overflow-x-auto pb-3 scrollbar-thin [scrollbar-color:var(--color-paper)_transparent]">
-                <div v-for="book in books" :key="book.id" class="w-30 shrink-0 flex flex-col gap-2">
-                    <img :src="book.cover_url!" alt="" class="w-30 h-48 object-cover rounded-sm shadow-md">
-                    <button class="text-[12px] bg-button text-white border border-[#105aa6] rounded-md shadow-md py-0.5 cursor-pointer duration-100 active:scale-97">View details</button>
-                </div>
+            <div class="flex gap-6 mb-8 overflow-x-auto pb-3 scrollbar-thin [scrollbar-color:var(--color-paper)_transparent]">
+                <BookCard v-for="book in books" :key="book.id" :book="book"/>
             </div>
             
         </div>

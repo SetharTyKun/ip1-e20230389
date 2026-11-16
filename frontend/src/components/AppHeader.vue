@@ -14,15 +14,15 @@
 
     <!-- sub-header -->
     <div class="bg-paper p-4">
-        <div class="mx-auto max-w-5xl max-h-9 flex items-center justify-between gap-6">
+        <div class="mx-auto max-w-5xl max-h-9 flex items-center gap-6">
 
             <div class="flex flex-1 gap-4">
-                <RouterLink to="my-loans" class="flex shrink-0 gap-2 text-white pl-3 pr-4 py-1 rounded-lg min-h-full cursor-pointer hover:bg-[#d1cbb7]">
+                <RouterLink to="/my-loans" class="flex shrink-0 gap-2 pl-3 pr-4 py-1 rounded-lg min-h-full cursor-pointer hover:bg-[#d1cbb7]">
                     <img :src="myLoanIcon" alt="">
                     <p class="text-normal-text whitespace-nowrap">My loans</p>
                 </RouterLink>
 
-                <RouterLink to="my-loans" class="flex gap-2 text-white pl-3 pr-4 py-1 rounded-lg min-h-full cursor-pointer hover:bg-[#d1cbb7]">
+                <RouterLink to="/bookmarks" class="flex shrink-0 gap-2 pl-3 pr-4 py-1 rounded-lg min-h-full cursor-pointer hover:bg-[#d1cbb7]">
                     <img :src="bookmarkIcon" alt="">
                     <p class="text-normal-text whitespace-nowrap">Bookmarks</p>
                 </RouterLink>
@@ -32,13 +32,13 @@
                 <input
                     type="search"
                     placeholder="Search"
-                    class="rounded-lg border border-gray-300 bg-white px-2 py-1 min-h-ful ml-auto"
+                    class="rounded-lg border border-gray-300 bg-white px-2 py-1 min-h-full"
                 />
                 <img :src="SearchIcon" alt="" class="absolute right-1 top-1.5">
             </div>
 
-            <RouterLink to="/login">
-                <button class="bg-button text-white px-3 py-1 rounded-lg border border-[#105aa6] min-h-full cursor-pointer">Login</button>
+            <RouterLink to="/login" class="bg-button text-white px-3 py-1 rounded-lg border border-[#105aa6] min-h-full cursor-pointer">
+                Login
             </RouterLink>
 
         </div>
