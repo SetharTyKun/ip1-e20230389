@@ -13,21 +13,22 @@
     </div>
 
     <!-- sub-header -->
-    <div class="bg-paper p-4">
-        <div class="mx-auto max-w-5xl max-h-9 flex items-center gap-6">
+    <div class="mx-auto max-w-5xl max-h-9 flex items-center py-8">
+        
+        <!-- Buttons -->
+        <div class="flex flex-1 gap-4">
+            <RouterLink to="/my-loans" class="flex shrink-0 gap-2 pl-3 pr-4 py-1 rounded-lg min-h-full cursor-pointer hover:bg-[#d1cbb7]">
+                <img :src="myLoanIcon" alt="">
+                <p class="text-normal-text whitespace-nowrap">My loans</p>
+            </RouterLink>
+            <RouterLink to="/bookmarks" class="flex shrink-0 gap-2 pl-3 pr-4 py-1 rounded-lg min-h-full cursor-pointer hover:bg-[#d1cbb7]">
+                <img :src="bookmarkIcon" alt="">
+                <p class="text-normal-text whitespace-nowrap">Bookmarks</p>
+            </RouterLink>
+        </div>
 
-            <div class="flex flex-1 gap-4">
-                <RouterLink to="/my-loans" class="flex shrink-0 gap-2 pl-3 pr-4 py-1 rounded-lg min-h-full cursor-pointer hover:bg-[#d1cbb7]">
-                    <img :src="myLoanIcon" alt="">
-                    <p class="text-normal-text whitespace-nowrap">My loans</p>
-                </RouterLink>
-
-                <RouterLink to="/bookmarks" class="flex shrink-0 gap-2 pl-3 pr-4 py-1 rounded-lg min-h-full cursor-pointer hover:bg-[#d1cbb7]">
-                    <img :src="bookmarkIcon" alt="">
-                    <p class="text-normal-text whitespace-nowrap">Bookmarks</p>
-                </RouterLink>
-            </div>
-
+        <!-- Search input & Login button -->
+        <div class="flex gap-4">
             <div class="flex relative">
                 <input
                     type="search"
@@ -40,7 +41,6 @@
             <RouterLink to="/login" class="bg-button text-white px-3 py-1 rounded-lg border border-[#105aa6] min-h-full cursor-pointer">
                 Login
             </RouterLink>
-
         </div>
     </div>
 </template>

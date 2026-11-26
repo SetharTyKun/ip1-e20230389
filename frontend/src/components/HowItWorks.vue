@@ -11,7 +11,9 @@
         <div>
             <p class="text-3xl font-semibold mb-2 tracking-tight">Borrow books the way a library should.</p>
             <p class="text-base text-normal-text mb-16">Search online, collect at the desk. Your loans and due dates are always one click away.</p>
-            <button class="text-[14px] bg-button text-white border border-[#105aa6] rounded-md shadow-md py-1 px-4 cursor-pointer duration-100 active:scale-97">Register now</button>
+            <RouterLink to="/signup" >
+                <button class="text-[14px] bg-button text-white border border-[#105aa6] rounded-md shadow-md py-1 px-4 cursor-pointer duration-100 active:scale-97">Register now</button>
+            </RouterLink>
         </div>
 
         <!-- right -->

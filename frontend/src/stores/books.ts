@@ -17,6 +17,7 @@ export const useBooksStore = defineStore('books', () => {
             books.value = await getBooks()
         } catch {
             error.value = 'Could not load books.'
+            console.log(`Failed to fetch books: ${error}`)
         } finally {
             loading.value = false
         }

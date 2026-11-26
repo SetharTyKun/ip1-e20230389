@@ -1,10 +1,7 @@
 <script setup lang="ts">
     import type { Book } from '@/types/book'
-    import { useBooksStore } from '@/stores/books'
 
     const props = defineProps<{ book: Book }>()
-    const store = useBooksStore()
-
 </script>
 
 <template>
@@ -15,15 +12,15 @@
         <VTooltip placement="top" :distance="12">
 
             <!-- default slot: what need to be hovered on -->
-            <div>
+            <RouterLink :to="`/books/${book.id}`" class="cursor-pointer hover:brightness-75">
                 <!-- if the book has the cover -->
-                <img v-if="book.cover_url" :src="book.cover_url" class="h-48 w-32 rounded object-cover ring-4 ring-transparent transition" />
+                <img v-if="book.cover_url" :src="book.cover_url" class="h-48 w-32 rounded object-cover ring-4 ring-transparent transition shadow"/>
 
                 <!-- if not -->
                 <div v-else class="flex h-48 w-32 items-center justify-center rounded bg-border p-2 text-center text-xs text-normal-text/70 ring-4 ring-transparent transition border">
                     {{ book.title }}
                 </div>
-            </div>
+            </RouterLink>
 
             <!-- popper slot: what to show when hovering -->
             <template #popper>
@@ -36,9 +33,5 @@
                 </div>
             </template>
         </VTooltip>
-
-        <RouterLink :to="`/books/${book.id}`" class="text-center text-[12px] bg-button text-white border border-[#105aa6] rounded-lg shadow-md py-0.5 cursor-pointer duration-100 active:scale-97">
-            Learn more
-        </RouterLink>
     </div>
 </template>

@@ -3,12 +3,12 @@ import type { Book } from "@/types/book"
 
 export async function getBooks(): Promise<Book[]> {
     const response = await api.get<Book[]>('/books')
-    return response.data
+    return response.data.map((b) => ({ ...b, id: Number(b.id) }))
 }
 
 export async function getBookById(id: number): Promise<Book> {
     const response = await api.get<Book>(`/books/${id}`)
-    return response.data
+    return { ...response.data, id: Number(response.data.id) }
 }
 
 
