@@ -7,7 +7,7 @@
 <template>
     <!-- main-header -->
     <div class="bg-header p-2 text-white">
-        <div class="mx-auto max-w-5xl flex justify-between">
+        <div class="pl-4">
             <RouterLink to="/">Library Loans</RouterLink>
         </div>
     </div>

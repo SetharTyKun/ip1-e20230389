@@ -582,7 +582,7 @@
       "description": "Politics and spice on the desert planet Arrakis. Young Paul Atreides and his family are given control of the only source of a priceless substance, and a plot of betrayal pushes him toward his destiny.",
       "category_id": 9,
       "copies_total": 3,
-      "copies_available": 3,
+      "copies_available": 2,
       "active": true,
       "cover_url": "https://covers.openlibrary.org/b/isbn/9780441172719-M.jpg",
       "created_at": "2026-10-26T21:51:00.000Z",
@@ -978,6 +978,78 @@
       "cover_url": "https://covers.openlibrary.org/b/isbn/9780394800011-M.jpg",
       "created_at": "2026-11-09T07:50:00.000Z",
       "updated_at": null
+    }
+  ],
+  "loans": [
+    {
+      "id": 1,
+      "member_id": 2,
+      "book_id": 7,
+      "loaned_by_id": 1,
+      "borrowed_at": "2026-10-03T09:15:00.000Z",
+      "due_date": "2026-10-17T09:15:00.000Z",
+      "returned_at": "2026-10-15T14:40:00.000Z",
+      "returned_by_id": 1
+    },
+    {
+      "id": 2,
+      "member_id": 2,
+      "book_id": 11,
+      "loaned_by_id": 1,
+      "borrowed_at": "2026-10-08T10:05:00.000Z",
+      "due_date": "2026-10-22T10:05:00.000Z",
+      "returned_at": "2026-10-20T11:20:00.000Z",
+      "returned_by_id": 1
+    },
+    {
+      "id": 3,
+      "member_id": 2,
+      "book_id": 2,
+      "loaned_by_id": 1,
+      "borrowed_at": "2026-10-12T13:30:00.000Z",
+      "due_date": "2026-10-26T13:30:00.000Z",
+      "returned_at": "2026-10-28T10:00:00.000Z",
+      "returned_by_id": 1
+    },
+    {
+      "id": 4,
+      "member_id": 2,
+      "book_id": 5,
+      "loaned_by_id": 1,
+      "borrowed_at": "2026-10-20T09:45:00.000Z",
+      "due_date": "2026-11-03T09:45:00.000Z",
+      "returned_at": "2026-11-02T15:10:00.000Z",
+      "returned_by_id": 1
+    },
+    {
+      "id": 5,
+      "member_id": 2,
+      "book_id": 19,
+      "loaned_by_id": 1,
+      "borrowed_at": "2026-10-29T16:00:00.000Z",
+      "due_date": "2026-11-12T16:00:00.000Z",
+      "returned_at": "2026-11-10T12:25:00.000Z",
+      "returned_by_id": 1
+    },
+    {
+      "id": 6,
+      "member_id": 2,
+      "book_id": 28,
+      "loaned_by_id": 1,
+      "borrowed_at": "2026-11-06T11:30:00.000Z",
+      "due_date": "2026-11-20T11:30:00.000Z",
+      "returned_at": null,
+      "returned_by_id": null
+    },
+    {
+      "id": 7,
+      "member_id": 2,
+      "book_id": 1,
+      "loaned_by_id": 1,
+      "borrowed_at": "2026-11-20T10:10:00.000Z",
+      "due_date": "2026-12-04T10:10:00.000Z",
+      "returned_at": null,
+      "returned_by_id": null
     }
   ]
 }
