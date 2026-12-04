@@ -2,6 +2,9 @@ import { createRouter, createWebHistory } from "vue-router";
 
 export const router = createRouter({
   history: createWebHistory(),
+  scrollBehavior() {
+    return { top: 0 }
+  },
   routes: [
     // public
     { path: '/', name: 'home', component: () => import('@/views/HomeView.vue') },
@@ -9,7 +12,7 @@ export const router = createRouter({
     { path: '/signup', name: 'register', component: () => import('@/views/SignUpView.vue') },
 
     // catalogue (members and librarians)
-    { path: '/books', name: 'catalogue', component: () => import('@/views/BookView.vue') },
+    { path: '/books', name: 'books', component: () => import('@/views/BookView.vue') },
     { path: '/books/:id', name: 'book-detail', component: () => import('@/views/BookDetailView.vue') },
 
     // members

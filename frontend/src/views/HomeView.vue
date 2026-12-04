@@ -30,7 +30,6 @@
     const availableBooks = computed(() => visualBooks.value.filter((b) => b.copies_available > 0))
     const newArrivalBooks = computed(() => visualBooks.value.filter((b) => [...visualBooks.value].sort((a, b) => b.created_at.localeCompare(a.created_at))))
 
-
     onMounted( async () => {
         await Promise.all([bookStore.fetchBooks(), categoryStore.fetchCategories()])
         selectedCategoryId.value = categories.value.find((c) => c.name === selectedCategory.value)?.id ?? null

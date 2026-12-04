@@ -3,14 +3,14 @@
 </script>
 
 <template>
-    <div class="bg-white mx-auto max-w-5xl rounded-lg border border-[#d1cbb7] flex">
+    <div class="bg-white mx-auto max-w-5xl rounded-lg border border-[#d1cbb7] flex min-h-[578.38px]">
         <!-- left -->
         <div class="bg-card flex-3 rounded-tl-lg rounded-bl-lg">
             
         </div>
         
         <!-- right -->
-        <div class="bg-white flex-2 rounded-tr-lg rounded-br-lg">
+        <div class="bg-white flex-2 rounded-tr-lg rounded-br-lg my-auto">
             <form @submit.prevent="" class="flex flex-col p-10">
                 <p class="text-2xl font-bold">Log in</p>
                 <p class="text-sm text-normal-text mb-14">Sign in to your Library Loans account.</p>

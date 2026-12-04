@@ -41,11 +41,13 @@
         <div v-if="book" class="flex gap-6 mb-6">
             <!-- left -->
             <div class="flex flex-col gap-3 border border-border rounded-lg p-4">
-                <img v-if="book.cover_url" :src="book.cover_url" :alt="`Cover of ${book.title}`" class="h-65 w-45 rounded object-cover" />
+                <!-- img -->
+                <img v-if="book.cover_url" :src="book.cover_url" :alt="`Cover of ${book.title}`" class="h-65 w-45 rounded object-cover shadow" />
                 <div v-else class="flex h-65 w-45 items-center justify-center rounded bg-border p-4 text-center text-normal-text/70">
                     {{ book.title }}
                 </div>
-                <button @click="bookmarkStore.toggle(book.id)" class="rounded-lg border border-border py-0.5 bg-card text-center text-normal-text hover:bg-[#f5f3eb] cursor-pointer duration-100 active:scale-97 flex justify-center items-center gap-2">
+
+                <button @click="bookmarkStore.toggle(book.id)" class="rounded-lg border border-border py-0.5 bg-card text-center text-normal-text hover:bg-[#f5f3eb] cursor-pointer duration-100 active:scale-97 flex justify-center items-center gap-2 mt-auto">
                     <img :src="bookmarkStore.isBookmarked(book.id) ? bookmarkIconFilled : bookmarkIconUnfilled" alt="" class="h-5 w-5">
                     <p>Bookmark</p>
                 </button>

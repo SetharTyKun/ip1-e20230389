@@ -36,7 +36,7 @@
 <template>
     <!-- content -->
     <div class="bg-white mx-auto max-w-5xl text-normal-text p-4 rounded-lg border border-[#d1cbb7] min-h-[70vh] flex flex-col">
-        <p class="text-xl font-semibold mb-2">My loans</p>
+        <p class="text-xl font-semibold mb-6">My loans</p>
 
         <!-- card -->
         <div v-if="joinLoansWithBooks.length" v-for="row in joinLoansWithBooks" :key="row.loan.id" class="flex justify-between items-center bg-[#f5f3eb] rounded-md border border-border p-3 mb-3">
@@ -64,7 +64,7 @@
                 </div>
 
                 <RouterLink :to="`/books/${row.book.id}`">
-                    <button class="duration-100 active:scale-97 text-sm rounded-lg border border-border px-2 py-1 bg-card text-center hover:bg-[#f5f3eb] cursor-pointer">View</button>
+                    <button class="duration-100 active:scale-97 text-sm rounded-lg border border-border px-6 py-1 bg-card text-center hover:bg-[#f5f3eb] cursor-pointer">View</button>
                 </RouterLink>
             </div>
         </div>
