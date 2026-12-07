@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# build outputs & caches
+dist/
+*.tsbuildinfo
+
+# environment & logs
+.env
+.env.*
+*.log
+
+# coverage
+coverage/
