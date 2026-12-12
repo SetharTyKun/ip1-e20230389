@@ -13,6 +13,6 @@
 
 <template>
     <div>
-        <p @click="emit('select', cat.name)">{{ cat.name }}</p>
+        <p @click="emit('select', cat.name)">{{ cat.name }}</p>œœœ
     </div>
 </template>
