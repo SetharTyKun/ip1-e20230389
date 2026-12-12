@@ -1,0 +1,95 @@
+// use prisma-8
+
+enum Role {
+  MEMBER
+  LIBRARIAN
+  ADMIN
+}
+
+model User {
+  id            Int          @id @default(autoincrement())
+  email         String       @unique
+  passwordHash  String       @map("password_hash")
+  name          String       
+  role          Role
+  active        Boolean      @default(true)
+  createdAt     DateTime     @default(now()) @onCreate(now()) @map("created_at")
+
+  loansAsMember     Loan[]        @relation("LoanMember")
+  loansLent         Loan[]        @relation("LoanLentBy")
+  loansReceived     Loan[]        @relation("LoanReturnedBy")
+  activityLogs      ActivityLog[]
+
+  @@map("users")
+}
+
+model Book {
+  id              Int                @id @default(autoincrement())
+  title           String
+  author          String
+  isbn            String             @unique
+  publishedYear   Int?               @map("published_year")
+  totalPages      Int?               @map("total_pages")
+  shelfLocation   String?            @map("shelf_location")
+  description     String?
+  categoryId      Int                @map("category_id")
+  copiesTotal     Int                @map("copies_total")
+  copiesAvailable Int                @map("copies_available")
+  active          Boolean            @default(true)
+  coverUrl        String?            @map("cover_url")
+  createdAt       DateTime           @default(now()) @onCreate(now()) @map("created_at")
+  updatedAt       temporal.UpdatedAt @map("updated_at")
+
+  category        Category           @relation(fields: [categoryId], references: [id])
+  loans           Loan[]
+
+  @@map("books")
+}
+
+model Category {
+  id       Int        @id @default(autoincrement())
+  name     String
+  parentId Int?       @map("parent_id")
+  active   Boolean    @default(true)
+
+  parent   Category?  @relation("CategoryTree", fields: [parentId], references: [id])
+  children Category[] @relation("CategoryTree")
+  books    Book[]
+
+  @@map("categories")
+}
+
+model Loan {
+  id           Int       @id @default(autoincrement())
+  memberId     Int       @map("member_id")
+  bookId       Int       @map("book_id")
+  loanedById   Int       @map("loaned_by_id")
+  borrowedAt   DateTime  @map("borrowed_at")
+  dueDate      DateTime  @map("due_date")
+  returnedAt   DateTime? @map("returned_at")
+  returnedById Int?      @map("returned_by_id")
+
+  member     User  @relation("LoanMember", fields: [memberId], references: [id])
+  book       Book  @relation(fields: [bookId], references: [id])
+  loanedBy   User  @relation("LoanLentBy", fields: [loanedById], references: [id])
+  returnedBy User? @relation("LoanReturnedBy", fields: [returnedById], references: [id])
+
+  @@index([memberId])
+  @@index([bookId])
+  @@map("loans")
+}
+
+model ActivityLog {
+  id         Int      @id @default(autoincrement())
+  userId     Int?     @map("user_id")
+  action     String
+  entityType String   @map("entity_type")
+  entityId   Int?     @map("entity_id")
+  oldValue   String?  @map("old_value")
+  newValue   String?  @map("new_value")
+  createdAt  DateTime @default(now()) @onCreate(now()) @map("created_at")
+
+  user User? @relation(fields: [userId], references: [id])
+
+  @@map("activity_logs")
+}
